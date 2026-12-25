@@ -2306,7 +2306,7 @@ import html
 # You can also set it as an environment variable TMDB_API_KEY.
 # ------------------------------------------------------------
 
-TMDB_API_KEY = "eyJhbGciOiJIUzI1NiJ9.eyJhdWQiOiI5ZDdlN2I4ZmNkMTY1MDFhNDU4ZjFmNjE3MjhmOWEwMyIsIm5iZiI6MTc5NTA3NzAwMS45OTUwMDAxLCJzdWIiOiI2YWZlYjM4OTg1OTk0ODNkNjg4MWM3NzAiLCJzY29wZXMiOlsiYXBpX3JlYWQiXSwidmVyc2lvbiI6MX0.g7DWegVAvWKK-0PUr-YLlZmBnu8XEuoFCYGU-pj-r0M"
+TMDB_API_KEY = "YOUR TMDB API KEY"
 
 # ------------------------------------------------------------
 # 1. CHECK EXISTING ML OBJECTS
